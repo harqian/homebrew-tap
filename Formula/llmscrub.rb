@@ -3,8 +3,8 @@ class Llmscrub < Formula
 
   desc "Sweep LLM agent logs (Claude Code, Codex) for leaked secrets and redact them"
   homepage "https://github.com/harqian/llmscrub"
-  url "https://github.com/harqian/llmscrub/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "c6752651a9a3e2524d8005b9af510a4266c8f85f19a1a9bc556f5a2d7453a996"
+  url "https://github.com/harqian/llmscrub/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "071bbbc82c20dc5e9aa5fe318f61b841d1e5932aa2e98874a456e5267b98c844"
   license "MIT"
 
   depends_on "python@3.12"
